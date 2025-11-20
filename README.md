@@ -7,17 +7,7 @@ Master of Science in Computer Science student with a strong foundational backgro
 
 🛠️ Featured Projects
 
-1. The Battle of Neighborhoods: Geospatial and Clustering Analysis
-
-(Python - Data Scripting & Visualization)
-
-Relevance to Bosch: Showcases advanced Python scripting for data ingestion, cleaning, and preparation. Demonstrates the ability to generate charts and visualizations (similar to Grafana/dashboarding tasks).
-
-Key Techniques: Web Scraping (BeautifulSoup), Geospatial Data Handling, Foursquare API integration, K-Means Clustering, Data Visualization (Folium, Matplotlib).
-
-[# Capstone Project: The Battle of Neighborhoods](https://github.com/manishavaibhav/capstone-project-.git)
-
-2. Brain Tumor Detection: CNN Implementation
+1. Brain Tumor Detection: CNN Implementation
 
 (Python - Data Pipelines & Robust Design)
 
@@ -27,6 +17,16 @@ Technical Stack: Python, TensorFlow/Keras, NumPy, Pandas.
 
 [# Project Name: Identification and Classification of Brain Tumor
 ](https://github.com/manishavaibhav/Bachelor-Project-thesis.git)
+
+2. The Battle of Neighborhoods: Geospatial and Clustering Analysis
+
+(Python - Data Scripting & Visualization)
+
+Relevance to Bosch: Showcases advanced Python scripting for data ingestion, cleaning, and preparation. Demonstrates the ability to generate charts and visualizations (similar to Grafana/dashboarding tasks).
+
+Key Techniques: Web Scraping (BeautifulSoup), Geospatial Data Handling, Foursquare API integration, K-Means Clustering, Data Visualization (Folium, Matplotlib).
+
+[# Capstone Project: The Battle of Neighborhoods](https://github.com/manishavaibhav/capstone-project-.git)
 
 ⚙️ Core Technical Skills (Focus on Embedded)
 
